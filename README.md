@@ -47,13 +47,11 @@ Voiceover & Syncing,20 Minutes,Automated (Instant)
 Rendering & Exporting,15 Minutes,Automated (Cloud)
 Total Time Per Video,~2.5 Hours,~5–8 Minutes
 
-Gemini said
-This section is the "closer"—it proves that your automation isn't just a technical achievement, but a massive force multiplier for productivity.
 
-The Bottom Line: Automation vs. Human Effort
+# The Bottom Line: Automation vs. Human Effort
 To put the power of this n8n workflow into perspective, here is a comparison of what it takes to produce high-retention "Faceless" content manually versus using this autonomous engine.
 
-Efficiency Comparison
+# Efficiency Comparison
 Task	Manual Editing (Human)	AI Content Factory (n8n)
 Research & Scripting	30–45 Minutes	< 2 Minutes
 Asset Sourcing (B-Roll/Images)	60+ Minutes	< 3 Minutes
